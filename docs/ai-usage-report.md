@@ -1,82 +1,61 @@
-# AI Usage Report - Assignment 2
+# AI Usage Report – Assignment 4
 
 ## 1. Tools Used & Use Cases
 
-**Claude (Anthropic)** was the AI tool I used. As in Assignment 1, I used it step by step rather than asking it to build everything at once.
-
-| Stage | How I used Claude |
-|---|---|
-| Planning | Went through the assignment requirements and decided which feature to build for each one (dynamic content, data handling, animation, error handling) |
-| Repository setup | Terminal commands to clone the new repository and copy my Assignment 1 files into it as a starting point |
-| Filter & search | Generated the filter buttons, `data-category` attributes, and the JavaScript that shows or hides cards |
-| Dark mode | Generated the theme toggle and the `localStorage` code that remembers the choice |
-| Form validation | Generated the validation logic, the error messages, and the regular expression for checking emails |
-| Animations | Suggested the hover lift, colour transitions, and the fade-in keyframe animation |
-| Debugging | Helped me find why the filter buttons were not appearing (my CSS had been pasted inside a media query), why a second theme button showed at the bottom of the page (a duplicate `id`), and why my contact section lost its heading and alignment (a missing `<section>` tag) |
-| Code explanation | Explained each new piece line by line, including `data` attributes, `localStorage`, and how the regular expression works |
-| Documentation | Helped draft this report, the README, and the technical documentation, which I reviewed and completed |
+| Tool (model) | How I used it |
+|--------------|---------------|
+| Claude (Opus 5.5) | Understanding the assignment and AI declaration requirements; setting up the repository structure with Git; building the animated skills section; connecting the contact form to Formspree; reviewing my code for bugs; cleaning up code formatting; writing project card descriptions; drafting the README, technical documentation and this report template. |
 
 ## 2. Benefits & Challenges
 
-**Benefits**
-- **Speed:** I could add four new features in one session instead of searching for tutorials for each one.
-- **Explanations:** I understood *why* the code works, for example that `localStorage` survives a refresh while a variable does not.
-- **Debugging from screenshots:** When I shared pictures of my page, Claude identified problems I could not see, such as CSS rules trapped inside a media query.
+**Benefits:**
+- Claude reviewed my whole Assignment 3 site and found bugs I hadn't noticed, such as project cards sliding over the sticky navbar and the contact form showing a "received" message without actually sending anything.
+- It explained Git errors step by step, for example when I accidentally created a nested folder and got "remote origin already exists".
+- It helped me turn the requirements into a clear checklist so I didn't miss any deliverable.
 
-**Challenges**
-- **Copy-and-paste errors:** The hardest part was not the code but placing it correctly. I broke my HTML structure twice by pasting a block in the wrong place, which deleted my projects section and nested one section inside another.
-- **Generic suggestions:** The first suggestions were generic. I had to decide which features actually suited my portfolio.
-- **Checking the output:** Some code had small issues in my context, such as the search box staying white in dark mode because it had no background colour set.
+**Challenges:**
+- When I pasted AI code into my files, I sometimes put it in the wrong place. Once I added the `async` line as a new line instead of replacing the old one, which broke the entire script, so the theme toggle and filters stopped working too.
+- The first descriptions it wrote for my ENGL 214 and BUS 200 cards were based only on my slides and PDF, so I had to check them and adjust the wording to match what I actually did.
+- Some suggestions assumed things it couldn't see, so I had to test everything in the browser myself.
 
 ## 3. Learning Outcomes
 
-- **`data-` attributes:** how to store my own information on an HTML element and read it in JavaScript with `dataset`.
-- **`localStorage`:** how browsers save small pieces of data between visits, and the difference between that and a normal variable.
-- **Form validation:** how `novalidate` lets me replace the browser's default messages with my own, and how a regular expression checks an email's shape.
-- **CSS animation:** the difference between a `transition` (reacts to a change) and `@keyframes` (a defined sequence).
-- **Debugging structure:** how a single misplaced brace or a missing closing tag can break an entire section, and how to read the page to work out where.
-- **Git workflow:** committing each feature separately to keep a meaningful history.
+- **CSS stacking:** a `transform` creates a new stacking layer, which is why hovered cards appeared above my navbar; `z-index` on the sticky navbar fixes it.
+- **IntersectionObserver:** how to run code once when a section scrolls into view, and `disconnect()` it afterwards.
+- **Sending forms with fetch:** using `FormData`, checking `response.ok`, and using `try/catch/finally` to show loading, success and error states.
+- **Git:** how Git looks in parent folders for a repository, how to check and fix a remote with `git remote -v`, and how to credit AI in commit messages.
+- **Image optimization:** converting large PNG screenshots to compressed JPGs with `sips`.
 
 ## 4. Responsible Use & Modifications
 
-I did not submit the AI output unchanged. What I decided or changed myself:
+- I tested every change in the browser (and on my phone) before committing, including the error cases: I turned off Wi-Fi to check the form and GitHub error messages.
+- I set my own skill levels instead of keeping the example percentages.
+- I reviewed and edited the project descriptions, README and technical documentation so they describe my work accurately.
+- I only kept code I understand and can explain, and I marked every AI-assisted commit with `Assisted-by: Claude (Opus 5.5)`.
+- I did not share any passwords, API keys or personal data with the AI.
 
-- **Chose the features:** I selected filter and search for dynamic content, and dark mode with `localStorage` for data handling, because they suit a portfolio. I also decided to bring back the theme toggle I had removed in Assignment 1.
-- **Chose the categories:** I labelled my own projects as Web and Hardware.
-- **Fixed the AI's code:** I added a background and text colour to the search box so it works in dark mode, and merged duplicated CSS rules.
-- **Fixed my own mistakes:** I repaired the HTML structure after pasting errors, and removed a duplicate theme button and a duplicate `form-status` element.
-- **Code comments:** the comments in my files were written by the AI. I asked for a line-by-line explanation of each feature so that I understand what every part does and can explain it.
+## 5. Usage Log
 
-- **Completed the documentation:** I checked the drafted README and technical documentation against my actual code and filled in my own testing details.
+| ID  | Tool (model) | Date | Purpose | Files affected | What I changed and how I verified it |
+|-----|--------------|------|---------|----------------|--------------------------------------|
+| C01 | Claude (Opus 5.5) | 2026-11-28 | Requirements checklist, Git setup, skills section, Formspree form, code review and cleanup, new project cards, README, technical docs, this report | `index.html`, `css/styles.css`, `js/script.js`, `README.md`, `docs/technical-documentation.md`, `docs/ai-usage-report.md` | Set my own skill levels, edited descriptions and docs, fixed paste mistakes; tested each feature locally, on GitHub Pages and on my phone |
+| A01 | Claude (Opus 5.5) | 2026-11-28 | Skills section (HTML, CSS, JS) | `index.html`, `css/styles.css`, `js/script.js` | Changed skill levels; checked animation, dark mode and phone layout |
+| A02 | Claude (Opus 5.5) | 2026-11-28 | Formspree contact form code | `index.html`, `css/styles.css`, `js/script.js` | Added my form ID; tested a real message and the offline error |
+| A03 | Claude (Opus 5.5) | 2026-11-28 | Cleaned-up `index.html`, `styles.css`, `script.js` | `index.html`, `css/styles.css`, `js/script.js` | Compared with my version; clicked through every feature after replacing |
+| A04 | Claude (Opus 5.5) | 2026-11-28 | New project cards and filters (ENGL 214, BUS 200) | `index.html`, `css/styles.css` | Edited descriptions; tested filters, search and sort |
+| A05 | Claude (Opus 5.5) | 2026-11-28 | README and technical documentation drafts | `README.md`, `docs/technical-documentation.md` | Corrected the testing details and wording to match my work |
+| A06 | Claude (Opus 5.5) | 2026-11-28 | AI usage report template and draft | `docs/ai-usage-report.md` | Rewrote sections in my own words and checked the log against my commits |
 
-**How I checked correctness**
-- Tested every feature by hand: each filter button, searching for a word that exists and one that does not, toggling the theme and refreshing to confirm it was remembered, and submitting the form empty, with a bad email, and correctly filled.
-- Checked the layout at desktop, tablet and phone sizes using browser DevTools.
-- Used the browser console to check for errors.
-- Read through each piece of code so I could explain it in my technical documentation.
+> C = conversation, A = AI-generated artifact. Each ID matches a file in the AI Evidence ZIP.
 
+## 6. AI Used for the Presentation
 
-**Academic integrity:** All AI assistance is documented in this report. The decisions, content, and final code choices are my own, and I understand every part of what I submitted.
+[Fill in after making the slides and video: list any AI used for slides, script, voice-over or video editing, or write "No AI was used for the presentation."]
 
-## 5. AI Usage Log
+## 7. Declaration
 
-| # | Tool | Date | Purpose | Files affected | What I changed |
-|---|---|---|---|---|---|
-| 1 | Claude (Anthropic) | 16 Oct 2026 | Reviewed the Assignment 2 requirements and planned which feature to build for each one | — (planning only) | Chose filter + search for dynamic content and dark mode with `localStorage` for data handling; rejected the suggestion to fetch from a public API as it did not fit a portfolio |
-| 2 | Claude (Anthropic) | 16 Oct 2026 | Terminal commands to clone the new repository and copy my Assignment 1 files into it | repository setup | Adjusted the paths because my repository was inside an `HW` folder, not where the AI assumed |
-| 3 | Claude (Anthropic) | 19 Oct 2026 | Generated the project filter buttons, search box, and the JavaScript that shows/hides cards | `index.html`, `css/styles.css`, `js/script.js` | Chose my own categories (Web, Hardware); fixed the CSS after I pasted it inside a media query by mistake; added a background and text colour to the search box so it works in dark mode |
-| 4 | Claude (Anthropic) | 19 Oct 2026 | Generated the dark/light theme toggle and the `localStorage` code that remembers the choice | `index.html`, `css/styles.css`, `js/script.js` | Moved the button into the navbar and deleted a duplicate one I had pasted; added a comment above the `body.dark` rule |
-| 5 | Claude (Anthropic) | 19 Oct 2026 | Generated the contact form validation, custom error messages, and the fade-in animation | `index.html`, `css/styles.css`, `js/script.js` | Repaired my HTML structure after pasting removed the `<section id="contact">` tag and heading; removed a duplicate `form-status` element |
-| 6 | Claude (Anthropic) | 19 Oct 2026 | Explained each new piece of code line by line (`data-` attributes, `localStorage`, the email regular expression) | index.html, css/styles.css, js/script.js | Code comments: the comments in my files were written by the AI. I asked for a line-by-line explanation of each feature so that I understand what every part does and can explain it.|
-| 7 | Claude (Anthropic) | 19 Oct 2026 | Drafted the README, technical documentation, and this report | `README.md`, `docs/technical-documentation.md`, `docs/ai-usage-report.md` | Checked every statement against my actual code, corrected the claim about code comments, and added my live demo link|
-
-*Full conversations and the AI's original output before my edits are submitted separately in `202368350-maryamalbasri-assignment2-ai-evidence.zip`.*
-
-## 6. Declaration
-
-I declare that I have disclosed all use of AI tools in this assignment, that the usage log above is complete and accurate, and that I understand and can explain every part of the code I submitted. The work submitted is my own, and all AI assistance has been documented as required.
+I declare that this report and the attached evidence document all of my AI use in this assignment, with complete and unedited conversations, and that I understand and can explain all the code I submitted. I understand that undeclared AI use or a false declaration will be treated as plagiarism according to KFUPM regulations.
 
 **Name:** Maryam Albasri
 **Student ID:** 202368350
-**Date:** 19/10/2026
-**Signature:** Maryam Albasri
+**Date:** [YYYY-MM-DD]
