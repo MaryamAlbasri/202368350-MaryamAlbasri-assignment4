@@ -1,0 +1,6 @@
+*-ai-evidence.zip
+conversations/
+artifacts/
+.DS_Store
+node_modules/
+.vscode/
