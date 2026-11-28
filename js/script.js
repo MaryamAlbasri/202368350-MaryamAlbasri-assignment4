@@ -35,8 +35,6 @@ changeNameBtn.addEventListener("click", () => {
 
 showGreeting();
 
-
-
 /* Highlight the nav link of the section in the middle of the screen */
 const sections = document.querySelectorAll("main section");
 const navLinks = document.querySelectorAll(".nav-links a");
@@ -46,8 +44,6 @@ const observer = new IntersectionObserver(
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
         const id = entry.target.id;
-
-
 
         /* Give the "active" class only to the matching link */
         navLinks.forEach((link) => {
@@ -144,7 +140,7 @@ form.addEventListener("submit", async (event) => {
   }
 
   formStatus.classList.add("show");
-});("show");
+});
 
 /* Open clicked project images in a popup */
 const lightbox = document.getElementById("lightbox");
@@ -158,8 +154,6 @@ document.querySelectorAll(".project-card img").forEach((img) => {
     lightbox.classList.add("open");
   });
 });
-
-
 
 function closeLightbox() {
   lightbox.classList.remove("open");
@@ -175,7 +169,6 @@ lightbox.addEventListener("click", (event) => {
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") closeLightbox();
 });
-
 
 /* Filter and search the projects */
 const filterBtns = document.querySelectorAll(".filter-btn");
@@ -219,6 +212,7 @@ filterBtns.forEach((btn) => {
 /* Live search while typing */
 searchInput.addEventListener("input", updateProjects);
 
+/* Dark/light theme toggle, remembered with localStorage */
 const themeToggle = document.getElementById("theme-toggle");
 
 /* Load the saved theme when the page opens */

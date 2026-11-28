@@ -59,6 +59,7 @@ h2 {
   padding: 16px 20px;
   position: sticky;
   top: 0;
+  z-index: 100;
   background: var(--bg);
   border-bottom: 1px solid var(--card);
 }
@@ -197,110 +198,10 @@ h2 {
   color: var(--muted);
 }
 
-/*  Contact form  */
-/* Contact form fields stacked vertically */
-#contact-form {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  max-width: 500px;
-}
-
-#contact-form input,
-#contact-form textarea {
-  padding: 10px;
-  border: 1px solid var(--muted);
-  border-radius: 8px;
-  background: var(--bg);
-  color: var(--text);
-  font: inherit;
-}
-
-#contact-form button {
-  padding: 12px;
-  background: var(--accent);
-  color: #ffffff;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  font: inherit;
-}
-
-/* Red status text when sending fails */
-#form-status.failed {
-  color: #d93025;
-}
-
-/* Faded button while the message is sending */
-#contact-form button:disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
-}
-
-/* Confirmation message shown after submitting */
-#form-status {
-  color: var(--accent);
-}
-
-/* Footer  */
-footer {
-  text-align: center;
-  padding: 24px;
-  color: var(--muted);
-}
-
-/* Image popup: hidden until the "open" class is added */
-.lightbox {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.85);
-  justify-content: center;
-  align-items: center;
-  z-index: 1000;
-}
-
-.lightbox.open {
-  display: flex;
-}
-
-.lightbox img {
-  max-width: 90%;
-  max-height: 85vh;
-  border-radius: 8px;
-}
-
-/* Close (✕) button in the top-right corner */
-.lightbox .close {
-  position: absolute;
-  top: 20px;
-  right: 30px;
-  color: #ffffff;
-  font-size: 2.5rem;
-  cursor: pointer;
-}
-
-/* Tablets and phones: 1 column */
-@media (max-width: 768px) {
-  .project-grid {
-    grid-template-columns: 1fr;
-  }
-
-  #about h1 {
-    font-size: 2rem;
-  }
-}
-
-/* Small phones: smaller nav text and padding */
-@media (max-width: 480px) {
-  .nav-links {
-    gap: 12px;
-    font-size: 0.9rem;
-  }
-
-  section {
-    padding: 60px 16px;
-  }
+/* Lift the card slightly on hover */
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
 /* Filter bar */
@@ -348,32 +249,54 @@ footer {
   cursor: pointer;
 }
 
-
-
-
-.project-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
-}
-
 /* Hide filtered-out cards and the empty-state message */
 .hidden {
   display: none;
 }
 
-
-
-/* Theme toggle button */
-#theme-toggle {
-  background: none;
-  border: none;
-  font-size: 1.3rem;
-  cursor: pointer;
-  transition: transform 0.2s;
+/*  Contact form  */
+/* Contact form fields stacked vertically */
+#contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 500px;
 }
 
-#theme-toggle:hover {
-  transform: scale(1.2);
+#contact-form input,
+#contact-form textarea {
+  padding: 10px;
+  border: 1px solid var(--muted);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+}
+
+#contact-form button {
+  padding: 12px;
+  background: var(--accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font: inherit;
+}
+
+/* Red status text when sending fails */
+#form-status.failed {
+  color: #d93025;
+}
+
+/* Faded button while the message is sending */
+#contact-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Confirmation message shown after submitting */
+#form-status {
+  color: var(--accent);
 }
 
 /* Form error messages */
@@ -404,6 +327,7 @@ footer {
     transform: translateY(0);
   }
 }
+
 /* GitHub repo cards */
 .repo-card {
   padding-top: 4px;
@@ -451,4 +375,84 @@ footer {
 
 #change-name {
   margin-bottom: 16px;
+}
+
+/* Theme toggle button */
+#theme-toggle {
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+#theme-toggle:hover {
+  transform: scale(1.2);
+}
+
+/* Footer  */
+footer {
+  text-align: center;
+  padding: 24px;
+  color: var(--muted);
+}
+
+/* Image popup: hidden until the "open" class is added */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.lightbox.open {
+  display: flex;
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 85vh;
+  border-radius: 8px;
+}
+
+/* Close (✕) button in the top-right corner */
+.lightbox .close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: #ffffff;
+  font-size: 2.5rem;
+  cursor: pointer;
+}
+
+/* Tablets and phones: 1 column */
+@media (max-width: 768px) {
+  .project-grid,
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #about h1 {
+    font-size: 2rem;
+  }
+}
+
+/* Small phones: wrap the navbar, smaller nav text and padding */
+@media (max-width: 480px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .nav-links {
+    gap: 12px;
+    font-size: 0.9rem;
+  }
+
+  section {
+    padding: 60px 16px;
+  }
 }
