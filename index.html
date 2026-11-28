@@ -6,7 +6,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Maryam Albasri | Portfolio</title>
-  <meta name="description" content="Maryam Albasri's portfolio: Computer Science student at KFUPM showcasing web and hardware projects.">
+  <meta name="description" content="Maryam Albasri's portfolio: Computer Science student at KFUPM showcasing web, hardware, research and business projects.">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
 </head>
@@ -92,6 +92,8 @@
         <button class="filter-btn active" data-filter="all">All</button>
         <button class="filter-btn" data-filter="web">Web</button>
         <button class="filter-btn" data-filter="hardware">Hardware</button>
+        <button class="filter-btn" data-filter="research">Research</button>
+        <button class="filter-btn" data-filter="business">Business</button>
         <input type="search" id="project-search" placeholder="Search projects...">
         <select id="project-sort" aria-label="Sort projects">
           <option value="newest">Newest first</option>
@@ -113,6 +115,20 @@
           <h3>Pipelined MIPS Processor</h3>
           <p>A COE301 project where I designed a 5-stage pipelined MIPS processor in Logisim, including data forwarding
             and stall logic to handle hazards.</p>
+        </article>
+
+        <article class="project-card" data-category="research" data-date="2026-07-01">
+          <img src="assets/images/engl214-research.jpg" alt="Title slide of the child drowning risk research presentation" loading="lazy">
+          <h3>Reducing Child Drowning Risk at Home</h3>
+          <p>An ENGL 214 research project proposing a mobile monitoring and access control system for private
+            residential pools, based on research into supervision gaps, pool access and detection time.</p>
+        </article>
+
+        <article class="project-card" data-category="business" data-date="2026-11-01">
+        <img src="assets/images/bus200-reuseit.jpg" alt="ReUseIt value proposition canvas" loading="lazy">
+          <h3>ReUseIt <span class="badge">In progress</span></h3>
+          <p>A BUS 200 business plan for a marketplace where homeowners buy and sell leftover renovation materials,
+            with quality-checked listings, a room coverage calculator and managed pickup and delivery.</p>
         </article>
       </div>
 
