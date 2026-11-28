@@ -15,7 +15,7 @@
 
 **Challenges:**
 - When I pasted AI code into my files, I sometimes put it in the wrong place. Once I added the `async` line as a new line instead of replacing the old one, which broke the entire script, so the theme toggle and filters stopped working too.
-- The first descriptions it wrote for my ENGL 214 and BUS 200 cards were based only on my slides and PDF, so I had to check them and adjust the wording to match what I actually did.
+- It wrote the descriptions for my ENGL 214 and BUS 200 cards from my slides and PDF, so I had to check that they matched what those projects were really about.
 - Some suggestions assumed things it couldn't see, so I had to test everything in the browser myself.
 
 ## 3. Learning Outcomes
@@ -29,8 +29,8 @@
 ## 4. Responsible Use & Modifications
 
 - I tested every change in the browser (and on my phone) before committing, including the error cases: I turned off Wi-Fi to check the form and GitHub error messages.
-- I set my own skill levels instead of keeping the example percentages.
-- I reviewed and edited the project descriptions, README and technical documentation so they describe my work accurately.
+- I chose which projects to add and gave the AI my own material (my ENGL 214 slides and BUS 200 PDF) to base the descriptions on.
+- When AI code broke my site after I pasted it in the wrong place, I found the problem and replaced the code correctly.
 - I only kept code I understand and can explain, and I marked every AI-assisted commit with `Assisted-by: Claude (Opus 5.5)`.
 - I did not share any passwords, API keys or personal data with the AI.
 
@@ -38,14 +38,14 @@
 
 | ID  | Tool (model) | Date | Purpose | Files affected | What I changed and how I verified it |
 |-----|--------------|------|---------|----------------|--------------------------------------|
-| C01 | Claude (Opus 5.5) | 2026-11-28 | Requirements checklist, Git setup, skills section, Formspree form, code review and cleanup, new project cards, README, technical docs, this report, slides, video script, video conversion help, evidence ZIP | `index.html`, `css/styles.css`, `js/script.js`, `README.md`, `docs/technical-documentation.md`, `docs/ai-usage-report.md`, `presentation/slides.pdf` | Set my own skill levels, edited descriptions and docs, fixed paste mistakes; tested each feature locally, on GitHub Pages and on my phone |
-| A01 | Claude (Opus 5.5) | 2026-11-28 | Skills section (HTML, CSS, JS) | `index.html`, `css/styles.css`, `js/script.js` | Changed skill levels; checked animation, dark mode and phone layout |
-| A02 | Claude (Opus 5.5) | 2026-11-28 | Formspree contact form code | `index.html`, `css/styles.css`, `js/script.js` | Added my form ID; tested a real message and the offline error |
-| A03 | Claude (Opus 5.5) | 2026-11-28 | Cleaned-up `index.html`, `styles.css`, `script.js` | `index.html`, `css/styles.css`, `js/script.js` | Compared with my version; clicked through every feature after replacing |
-| A04 | Claude (Opus 5.5) | 2026-11-28 | New project cards and filters (ENGL 214, BUS 200) | `index.html`, `css/styles.css` | Edited descriptions; tested filters, search and sort |
-| A05 | Claude (Opus 5.5) | 2026-11-28 | README and technical documentation drafts | `README.md`, `docs/technical-documentation.md` | Corrected the testing details and wording to match my work |
-| A06 | Claude (Opus 5.5) | 2026-11-28 | AI usage report template and draft | `docs/ai-usage-report.md` | Rewrote sections in my own words and checked the log against my commits |
-| A07 | Claude (Opus 5.5) | 2026-11-28 | Presentation slides, speaker notes and video script | `presentation/slides.pdf` | Edited the wording, added my own motivation, rehearsed and recorded the video myself |
+| C01 | Claude (Opus 5.5) | 2026-11-28 | Requirements checklist, Git setup, skills section, Formspree form, code review and cleanup, new project cards, README, technical docs, this report, slides, video script, video conversion help, evidence ZIP | `index.html`, `css/styles.css`, `js/script.js`, `README.md`, `docs/technical-documentation.md`, `docs/ai-usage-report.md`, `presentation/slides.pdf` | Pasted and fixed the code myself, added my Formspree ID, chose the projects and creative feature, provided my own images and material; tested the site locally, on GitHub Pages and on my phone |
+| A01 | Claude (Opus 5.5) | 2026-11-28 | Skills section (HTML, CSS, JS) | `index.html`, `css/styles.css`, `js/script.js` | Kept the example skill levels; checked the animation, dark mode and phone layout |
+| A02 | Claude (Opus 5.5) | 2026-11-28 | Formspree contact form code | `index.html`, `css/styles.css`, `js/script.js` | Added my own Formspree form ID; sent a real test message and checked it arrived |
+| A03 | Claude (Opus 5.5) | 2026-11-28 | Cleaned-up `index.html`, `styles.css`, `script.js` | `index.html`, `css/styles.css`, `js/script.js` | Replaced my files with these versions and checked the site still worked |
+| A04 | Claude (Opus 5.5) | 2026-11-28 | New project cards and filters (ENGL 214, BUS 200) | `index.html`, `css/styles.css` | Used the AI-written descriptions; added my own screenshots as images; tested filters, search and sort |
+| A05 | Claude (Opus 5.5) | 2026-11-28 | README and technical documentation drafts | `README.md`, `docs/technical-documentation.md` | Used the drafts as given; read them to check they describe my site |
+| A06 | Claude (Opus 5.5) | 2026-11-28 | AI usage report template and draft | `docs/ai-usage-report.md` | Used the AI draft; read it and asked for corrections where it described things I hadn't done |
+| A07 | Claude (Opus 5.5) | 2026-11-28 | Presentation slides, speaker notes and video script | `presentation/slides.pdf` | Used the slides and script as given; recorded, trimmed and exported the video myself |
 
 > C = conversation, A = AI-generated artifact. Each ID matches a file in the AI Evidence ZIP (`202368350-MaryamAlbasri-assignment4-ai-evidence.zip`): `conversations/` holds C01 (the share link https://claude.ai/share/1f7bbcf7-f360-4274-af9b-3c69587b7bfd and a full PDF export of the chat), and `artifacts/` holds A01–A07 as the AI produced them, before my edits. The evidence ZIP is submitted on Blackboard only and is not committed to this repository.
 
