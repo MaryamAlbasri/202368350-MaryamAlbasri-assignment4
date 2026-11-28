@@ -304,3 +304,37 @@ function updateTimer() {
 }
 
 setInterval(updateTimer, 1000); /* update every second */
+
+/* Animate the skill bars the first time the skills section is visible */
+const skillsSection = document.getElementById("skills");
+const skills = document.querySelectorAll(".skill");
+
+/* Count a percentage up from 0 to the target, in about 1.2 seconds */
+function countUp(element, target) {
+  let current = 0;
+  const timer = setInterval(() => {
+    current++;
+    element.textContent = `${current}%`;
+    if (current >= target) clearInterval(timer);
+  }, 1200 / target);
+}
+
+function fillSkills() {
+  skills.forEach((skill) => {
+    const level = Number(skill.dataset.level);
+    skill.querySelector(".skill-fill").style.width = `${level}%`;
+    countUp(skill.querySelector(".skill-percent"), level);
+  });
+}
+
+const skillsObserver = new IntersectionObserver(
+  (entries) => {
+    if (entries[0].isIntersecting) {
+      fillSkills();
+      skillsObserver.disconnect(); /* only animate once */
+    }
+  },
+  { threshold: 0.3 } /* start when 30% of the section is visible */
+);
+
+skillsObserver.observe(skillsSection);
