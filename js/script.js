@@ -61,7 +61,7 @@ const observer = new IntersectionObserver(
 
 sections.forEach((section) => observer.observe(section));
 
-/* Contact form with validation and feedback */
+/* Contact form with validation, sending and feedback */
 const form = document.getElementById("contact-form");
 const formStatus = document.getElementById("form-status");
 
@@ -75,7 +75,7 @@ function showError(input, errorId, message) {
   input.classList.toggle("invalid", message !== "");
 }
 
-form.addEventListener("submit", (event) => {
+form.addEventListener("submit", async (event) => {
   event.preventDefault(); /* stop the page from reloading */
 
   let valid = true;
@@ -112,11 +112,39 @@ form.addEventListener("submit", (event) => {
 
   if (!valid) return; /* stop here if something is wrong */
 
-  /* Everything is valid: show the confirmation */
-  formStatus.textContent = `Thanks, ${nameInput.value.trim()}! Your message has been received.`;
+  /* Everything is valid: send the message to Formspree */
+  const submitBtn = form.querySelector("button[type='submit']");
+  const visitorName = nameInput.value.trim(); /* save before the form is reset */
+
+  submitBtn.disabled = true;
+  submitBtn.textContent = "Sending...";
+  formStatus.classList.remove("failed");
+
+  try {
+    const response = await fetch(form.action, {
+      method: "POST",
+      body: new FormData(form),
+      headers: { Accept: "application/json" },
+    });
+
+    /* fetch only fails on network errors, so check the status too */
+    if (!response.ok) throw new Error(`Formspree returned ${response.status}`);
+
+    formStatus.textContent = `Thanks, ${visitorName}! Your message has been sent.`;
+    form.reset();
+  } catch (error) {
+    /* User-friendly message if sending fails */
+    formStatus.textContent = "Sorry, your message couldn't be sent. Please try again later.";
+    formStatus.classList.add("failed");
+    console.error(error);
+  } finally {
+    /* Re-enable the button whether it worked or not */
+    submitBtn.disabled = false;
+    submitBtn.textContent = "Send";
+  }
+
   formStatus.classList.add("show");
-  form.reset();
-});
+});("show");
 
 /* Open clicked project images in a popup */
 const lightbox = document.getElementById("lightbox");

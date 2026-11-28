@@ -226,6 +226,17 @@ h2 {
   font: inherit;
 }
 
+/* Red status text when sending fails */
+#form-status.failed {
+  color: #d93025;
+}
+
+/* Faded button while the message is sending */
+#contact-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
 /* Confirmation message shown after submitting */
 #form-status {
   color: var(--accent);
