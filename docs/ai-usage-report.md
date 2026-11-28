@@ -4,7 +4,7 @@
 
 | Tool (model) | How I used it |
 |--------------|---------------|
-| Claude (Opus 5.5) | Understanding the assignment and AI declaration requirements; setting up the repository structure with Git; building the animated skills section; connecting the contact form to Formspree; reviewing my code for bugs; cleaning up code formatting; writing project card descriptions; drafting the README, technical documentation and this report template. |
+| Claude (Opus 5.5) | Understanding the assignment and AI declaration requirements; setting up the repository structure with Git; building the animated skills section; connecting the contact form to Formspree; reviewing my code for bugs; cleaning up code formatting; writing project card descriptions; drafting the README, technical documentation and this report template; drafting the presentation slides, speaker notes and video script; troubleshooting the video recording and conversion; organizing the AI evidence ZIP. |
 
 ## 2. Benefits & Challenges
 
@@ -38,19 +38,20 @@
 
 | ID  | Tool (model) | Date | Purpose | Files affected | What I changed and how I verified it |
 |-----|--------------|------|---------|----------------|--------------------------------------|
-| C01 | Claude (Opus 5.5) | 2026-11-28 | Requirements checklist, Git setup, skills section, Formspree form, code review and cleanup, new project cards, README, technical docs, this report | `index.html`, `css/styles.css`, `js/script.js`, `README.md`, `docs/technical-documentation.md`, `docs/ai-usage-report.md` | Set my own skill levels, edited descriptions and docs, fixed paste mistakes; tested each feature locally, on GitHub Pages and on my phone |
+| C01 | Claude (Opus 5.5) | 2026-11-28 | Requirements checklist, Git setup, skills section, Formspree form, code review and cleanup, new project cards, README, technical docs, this report, slides, video script, video conversion help, evidence ZIP | `index.html`, `css/styles.css`, `js/script.js`, `README.md`, `docs/technical-documentation.md`, `docs/ai-usage-report.md`, `presentation/slides.pdf` | Set my own skill levels, edited descriptions and docs, fixed paste mistakes; tested each feature locally, on GitHub Pages and on my phone |
 | A01 | Claude (Opus 5.5) | 2026-11-28 | Skills section (HTML, CSS, JS) | `index.html`, `css/styles.css`, `js/script.js` | Changed skill levels; checked animation, dark mode and phone layout |
 | A02 | Claude (Opus 5.5) | 2026-11-28 | Formspree contact form code | `index.html`, `css/styles.css`, `js/script.js` | Added my form ID; tested a real message and the offline error |
 | A03 | Claude (Opus 5.5) | 2026-11-28 | Cleaned-up `index.html`, `styles.css`, `script.js` | `index.html`, `css/styles.css`, `js/script.js` | Compared with my version; clicked through every feature after replacing |
 | A04 | Claude (Opus 5.5) | 2026-11-28 | New project cards and filters (ENGL 214, BUS 200) | `index.html`, `css/styles.css` | Edited descriptions; tested filters, search and sort |
 | A05 | Claude (Opus 5.5) | 2026-11-28 | README and technical documentation drafts | `README.md`, `docs/technical-documentation.md` | Corrected the testing details and wording to match my work |
 | A06 | Claude (Opus 5.5) | 2026-11-28 | AI usage report template and draft | `docs/ai-usage-report.md` | Rewrote sections in my own words and checked the log against my commits |
+| A07 | Claude (Opus 5.5) | 2026-11-28 | Presentation slides, speaker notes and video script | `presentation/slides.pdf` | Edited the wording, added my own motivation, rehearsed and recorded the video myself |
 
-> C = conversation, A = AI-generated artifact. Each ID matches a file in the AI Evidence ZIP.
+> C = conversation, A = AI-generated artifact. Each ID matches a file in the AI Evidence ZIP (`202368350-MaryamAlbasri-assignment4-ai-evidence.zip`): `conversations/` holds C01 (the share link https://claude.ai/share/1f7bbcf7-f360-4274-af9b-3c69587b7bfd and a full PDF export of the chat), and `artifacts/` holds A01–A07 as the AI produced them, before my edits. The evidence ZIP is submitted on Blackboard only and is not committed to this repository.
 
 ## 6. AI Used for the Presentation
 
-[Fill in after making the slides and video: list any AI used for slides, script, voice-over or video editing, or write "No AI was used for the presentation."]
+The slides, speaker notes and video script were drafted with Claude (Opus 5.5) and edited by me. I recorded the video myself with macOS screen recording, trimmed it with QuickTime, and converted it to MP4 with ffmpeg (Claude helped me with the conversion commands). No AI was used for the voice-over or to generate any video content.
 
 ## 7. Declaration
 
@@ -58,4 +59,4 @@ I declare that this report and the attached evidence document all of my AI use i
 
 **Name:** Maryam Albasri
 **Student ID:** 202368350
-**Date:** [YYYY-MM-DD]
+**Date:** 2026-11-28
