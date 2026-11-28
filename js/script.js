@@ -1,7 +1,7 @@
 /* Greeting based on the time of day, plus the visitor's saved name */
 const greeting = document.getElementById("greeting");
 const nameBox = document.getElementById("name-box");
-const nameInput2 = document.getElementById("visitor-name");
+const visitorNameInput = document.getElementById("visitor-name");
 const saveNameBtn = document.getElementById("save-name");
 const changeNameBtn = document.getElementById("change-name");
 
@@ -21,10 +21,10 @@ function showGreeting() {
 }
 
 saveNameBtn.addEventListener("click", () => {
-  const name = nameInput2.value.trim();
+  const name = visitorNameInput.value.trim();
   if (name === "") return; /* ignore empty names */
   localStorage.setItem("visitorName", name);
-  nameInput2.value = "";
+  visitorNameInput.value = "";
   showGreeting();
 });
 

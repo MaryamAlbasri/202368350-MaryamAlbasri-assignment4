@@ -8,6 +8,7 @@
   <title>Maryam Albasri | Portfolio</title>
   <meta name="description" content="Maryam Albasri's portfolio: Computer Science student at KFUPM showcasing web and hardware projects.">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
 </head>
 
 <body>
@@ -31,7 +32,7 @@
     <!-- About Me -->
     <section id="about">
       <p id="greeting"></p>
-            <!-- Ask for the visitor's name (hidden once it's saved) -->
+      <!-- Ask for the visitor's name (hidden once it's saved) -->
       <div id="name-box">
         <input type="text" id="visitor-name" placeholder="What's your name?" aria-label="Your name">
         <button id="save-name">Save</button>
@@ -81,6 +82,7 @@
         </div>
       </div>
     </section>
+
     <!-- Projects -->
     <section id="projects">
       <h2>Projects</h2>
@@ -100,13 +102,15 @@
 
       <div class="project-grid">
         <article class="project-card" data-category="web" data-date="2026-05-01">
-        <img src="assets/images/LogIn.jpg" alt="University Bus Tracker prototype" loading="lazy">          <h3>University Bus Tracker</h3>
+          <img src="assets/images/LogIn.jpg" alt="University Bus Tracker prototype" loading="lazy">
+          <h3>University Bus Tracker</h3>
           <p>A team project for SWE206 that helps students track campus buses and check routes and schedules, making it
             easier to plan trips around the university.</p>
         </article>
 
         <article class="project-card" data-category="hardware" data-date="2025-12-01">
-        <img src="assets/images/Piplines.jpg" alt="Pipelined MIPS processor in Logisim" loading="lazy">          <h3>Pipelined MIPS Processor</h3>
+          <img src="assets/images/Piplines.jpg" alt="Pipelined MIPS processor in Logisim" loading="lazy">
+          <h3>Pipelined MIPS Processor</h3>
           <p>A COE301 project where I designed a 5-stage pipelined MIPS processor in Logisim, including data forwarding
             and stall logic to handle hazards.</p>
         </article>
@@ -116,7 +120,7 @@
       <p id="no-results" class="hidden">No projects found. Try a different filter or search term.</p>
     </section>
 
-        <!-- GitHub repositories (loaded from the GitHub API) -->
+    <!-- GitHub repositories (loaded from the GitHub API) -->
     <section id="github">
       <h2>My GitHub Repositories</h2>
       <p id="repo-status">Loading repositories...</p>
@@ -126,7 +130,9 @@
     <!-- Contact -->
     <section id="contact">
       <h2>Contact Me</h2>
-      <form id="contact-form" action="https://formspree.io/f/xwlojqly" method="POST" novalidate>        <label for="name">Name</label>
+
+      <form id="contact-form" action="https://formspree.io/f/xwlojqly" method="POST" novalidate>
+        <label for="name">Name</label>
         <input type="text" id="name" name="name">
         <small class="error" id="name-error"></small>
 
@@ -148,7 +154,7 @@
   <!-- Image popup (hidden until a project image is clicked) -->
   <div id="lightbox" class="lightbox">
     <span id="lightbox-close" class="close">&times;</span>
-    <img id="lightbox-img" src="" alt="">
+    <img id="lightbox-img" alt="">
   </div>
 
   <!-- Footer -->
